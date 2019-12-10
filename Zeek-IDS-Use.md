@@ -22,3 +22,5 @@ redef Notice::ignored_types += { SSL::Invalid_Server_Cert };
 ./zeekctl
 [ZeekControl] > deploy
 
+## 二.如果自定义邮件通知
+。。。后续完善。。。
