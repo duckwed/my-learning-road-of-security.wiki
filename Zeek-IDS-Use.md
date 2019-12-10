@@ -8,7 +8,8 @@ cd /opt/bro/share/zeek/base/frameworks/notice
 
 export {
 ...
-//## Ignored notice types.
+##/ Ignored notice types.
+
 const ignored_types: set[Notice::Type] = {} &redef; #本语句也可以找到跟他同类的句子，放在下一行即可
 }
 
