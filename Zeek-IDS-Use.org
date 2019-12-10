@@ -4,7 +4,7 @@
 查看/opt/bro/logs/current 目录下有notice文件，通过cat命令发现有很多SSL certificate validation failed的错误，其实我们可以忽略
 
 cd /opt/bro/share/zeek/base/frameworks/notice
-nano main.zeek
+* nano main.zeek
 
 export {
 ...
@@ -13,7 +13,7 @@ const ignored_types: set[Notice::Type] = {} &redef; #本语句也可以找到跟
 }
 
 
-nano  /opt/bro/share/zeek/site/local.zeek
+* nano  /opt/bro/share/zeek/site/local.zeek
 在文件末尾添加如下内容
 redef Notice::ignored_types += { SSL::Invalid_Server_Cert };
 
