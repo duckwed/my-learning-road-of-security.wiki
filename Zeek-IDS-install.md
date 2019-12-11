@@ -63,9 +63,13 @@ networks.cfg 里设置本地监听的网段，也就是生产内网或局域网�
 zeekctl.cfg 内定义了日志、邮件等目录，可以不做调整。
 
 各类可执行工具的目录所在为/opt/bro/bin
+配置文件在/opt/bro/etc
+
 1.cd /opt/bro/bin
+
 2../zeekctl
-[ZeekControl] > installinstall
+[ZeekControl] > check
+[ZeekControl] > install
 [ZeekControl] > start     然后自动启动
 
 
